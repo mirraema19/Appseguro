@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_button">#2196F3</color>
+    <color name="background_login">#F5F5F5</color>
+    <color name="background_weather">#E3F2FD</color>
+    <color name="header_bg">#FFFFFF</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+    <color name="temperature_text">#FF5722</color>
+    <color name="hint_text">#9E9E9E</color>
+    <color name="security_notice_bg">#FFF3E0</color>
+</resources>
